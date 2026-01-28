@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx next-app@latest:*)",
+      "Bash(npx --yes create-next-app@latest:*)",
+      "Bash(npm --version)",
+      "Bash(npx:*)",
+      "Bash(node --version)",
+      "Bash(npm install:*)",
+      "Bash(git remote add:*)",
+      "Bash(git add:*)"
+    ]
+  }
+}

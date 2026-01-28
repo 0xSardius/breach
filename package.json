@@ -9,13 +9,21 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@anthropic-ai/sdk": "^0.71.2",
+    "@farcaster/frame-sdk": "^0.1.13",
+    "@neynar/nodejs-sdk": "^3.126.0",
+    "@polymarket/clob-client": "^5.2.1",
+    "ethers": "^5.8.0",
     "next": "16.1.5",
+    "pg": "^8.17.2",
     "react": "19.2.3",
-    "react-dom": "19.2.3"
+    "react-dom": "19.2.3",
+    "zod": "^4.3.6"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
     "@types/node": "^20",
+    "@types/pg": "^8.16.0",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^9",
